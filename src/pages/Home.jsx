@@ -1,5 +1,4 @@
 import React from 'react'
-import Button2 from '../components/button2'
 import './Home.css';
 import '../App.css';
 import propic from './propic.jpg'

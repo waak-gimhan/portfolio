@@ -1,7 +1,6 @@
 import React, { useRef } from 'react';
 import './Hireus.css';
 import './AboutMe.css';
-import Submit from '../components/submit';
 import emailjs from "@emailjs/browser";
 import Menubar from '../components/menubar';
 import Footer from '../components/footer';
