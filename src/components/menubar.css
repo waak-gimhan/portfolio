@@ -1,0 +1,51 @@
+.menubar{
+  display:flex;
+  background:linear-gradient(90deg,rgba(78, 161, 255, 0.85)  0%,rgba(0, 0, 128, 1) 100%);
+  padding: 0.7rem 1rem;
+  justify-content: space-between;
+  border-radius: 40px;
+ 
+
+}
+.menubar-left{
+  display: flex;
+  text-align: center;
+  gap: 40px;
+  float: left;
+
+
+}
+.menubar-right{
+  display:flex;
+  gap:40px;
+  float: right;
+}
+.menubar-link{
+  color:white;
+  font-size: 18px;
+  text-align: center;
+  text-decoration: none;
+  padding-top: 10px;
+  font-weight: 700;
+
+
+}
+
+.menubar-link:hover{
+  color:#1E90FF ;
+}
+
+.menubar-logo{
+  width:90px;
+  height:45px;
+ padding:0px;
+}
+.menubar-name{
+  color: white;
+  font-size: 18px;
+  text-align: center;
+  text-decoration: none;
+  padding-top: 10px;
+ letter-spacing: 2px;
+ font-weight:700;
+}

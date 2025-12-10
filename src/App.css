@@ -1,0 +1,73 @@
+.hireus{
+  color: white;
+  background-color: #1E90FF;
+  padding: 7px;
+  width: 125px;
+  border-radius: 20px;
+  font-size: 20px;
+  font-family: serif;
+  transition: all 0.15s ease 0.15s;
+  font-weight: bold;
+  letter-spacing: 1px;
+  max-width: 100%;
+  border:none;
+  outline: none;
+  box-shadow: 0 4px 12px rgba(30, 144, 255, 0.15), 0 1.5px 4px rgba(0,0,0,0.10);
+
+}
+
+.submit{
+    color: white;
+  background-color: #1E90FF;
+  padding: 7px;
+  width: 125px;
+  border-radius: 20px;
+  font-size: 20px;
+  font-family: serif;
+  transition: all 0.15s ease 0.15s;
+  font-weight: bold;
+  letter-spacing: 1px;
+  max-width: 100%;
+  border:none;
+  outline: none;
+  box-shadow: 0 4px 12px rgba(12, 54, 108, 0.3), 0 1.5px 4px rgba(52, 12, 156, 0.1);
+  
+}
+
+
+.services{
+  color: white;
+  background-color:#1E90FF ;
+  padding: 7px;
+  width: 125px;
+  border-radius: 20px;
+  font-size: 20px;
+  font-family: serif;
+  transition: all 0.15s ease 0.15s;
+  font-weight: bold;
+  letter-spacing: 1px;
+  border:none;
+  box-shadow: 0 0 20px #fff;
+}
+
+.hireus:hover{
+  background-color:white;
+  box-shadow: 0 0 10px #fff;
+  color:#1E90FF;
+  transform: scale(1.2);
+}
+
+
+.services:hover{
+  background-color:white;
+  color:#1E90FF;
+  transform: scale(1.2);
+  
+}
+
+.submit:hover{
+    background-color:#000080;
+  color:white;
+  box-shadow: 0 0 20px #000080;
+  transform: scale(1.2);
+}

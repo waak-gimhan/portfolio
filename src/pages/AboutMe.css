@@ -1,0 +1,55 @@
+.About,.skilList,.placesLearn{
+    
+ border: 1px solid #000080;
+ display:flex;
+ flex-direction: column;
+ margin:10px 20px 10px 20px;
+ justify-content: center;
+ background-color: rgba(70, 93, 206, 0.2);
+ border-radius: 40px;
+    
+
+
+
+}
+.About1{
+    font-size: 40px;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    justify-content: center;
+    margin-top:2px ;
+    margin-bottom: 2px;
+    letter-spacing: 1.5px;
+    
+}
+
+
+.About3{
+    display: flex;
+    font-size:17px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    justify-content: center;
+    padding:5px;
+    line-height: 1.6;
+   
+}
+
+.skill,.projects,.places{
+    list-style: none;
+    display:flex;
+
+}
+.skilList,.places{
+ 
+    text-align: center;
+   color:black;
+   font-size: 20px;
+   font-weight: bold;
+   
+
+}
+.skillpic,.placespic{
+  width: 100%;
+  height: 65%;
+}
+

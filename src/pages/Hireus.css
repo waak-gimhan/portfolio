@@ -1,0 +1,79 @@
+.form{
+   
+    border: 1px solid #000080;
+    box-shadow: 1px 2px 8px rgba(66, 66, 162, 0.3);
+    border-radius: 20px;
+    min-height: 80vh; /* Full viewport height */
+    min-width: 80vh;       /* Optional: full width */
+    margin: 20px 15px 20px 15px; 
+}
+  
+    .text {
+        font-size: 20px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        padding: 20px 20px 20px 20px;
+        color: #000080;
+        margin-bottom: 16px; /* Add space below each label */
+    }
+    
+     .name,.email{
+        min-width: 140vh;
+        min-height: 3vh;
+        border-radius: 8px;
+        resize: vertical;
+        padding:12px;
+        font-size: 18px;
+        border:1px solid #1E90FF;
+        background-color: #f0f8ff;
+        color:#000080;
+        box-shadow:0 2px 8px rgba(30,144,255,0.08);
+        
+     }
+     .message{
+       min-width: 140vh;
+       min-height: 10vh;
+       resize: vertical;
+       padding: 12px;
+       font-size: 18px;
+       border-radius: 8px;
+       border: 1px solid #1E90FF;
+       background-color: #f0f8ff;
+       color: #000080;
+       box-shadow: 0 2px 8px rgba(30,144,255,0.08);
+}
+    
+    .form input:focus {
+        border-color: #000080;
+        box-shadow: 0 4px 16px rgba(30,144,255,0.18);
+        outline: none;
+    }
+
+    .hire{
+        text-align: center;
+        font-size: 40px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; ;
+        margin:0 5px 0 5px;
+    }
+    .hireus-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 16px;
+}
+
+.hireus-table td {
+  vertical-align: middle;
+  padding: 8px 16px;
+}
+
+.hireus-table label.text {
+  display: block;
+  text-align: right;
+  font-weight: bold;
+}
+
+.hireus-table input,
+.hireus-table textarea {
+  width: 100%;
+  box-sizing: border-box;
+}
+

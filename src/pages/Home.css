@@ -1,0 +1,97 @@
+.home-page{
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+ 
+  background: linear-gradient(to top left,rgba(88, 130, 214, 0.5),rgba(8, 3, 55, 0.5)),url("background.jpg")no-repeat center/cover; 
+  color:white;
+}
+.home-wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 40px;
+    
+    
+}
+.profile-pic{
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    object-fit: cover;
+    border:3px solid rgba(255, 255, 255, 0.7);
+    box-shadow: 0 0 500px rgba(0, 0,0, 1);
+    margin:10px 2px 10px 2px;
+    /*animation*/
+    animation: fadeIn 1s ease forward;
+    
+}
+
+.welcome{
+    font-size: 3rem;
+    font-weight: 300;
+    color: white;
+    letter-spacing: 2px;
+    margin: 2px;
+}
+
+.Name{
+    font-size: 4rem;
+    font-weight: 700;
+    color:white;
+    text-shadow: 5px 5px 15px rgba(9, 9, 9, 0.7);
+    margin: 8px 0 ;
+    -webkit-text-stroke: px white;
+    
+}
+
+.Name2{
+    font-size: 2.2rem;
+    font-weight: 400;
+    color: white;
+    margin-bottom: 25px;
+}
+ .Name3{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 1.5rem;
+    padding: 12px 22px;
+    min-width:25vh;
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+    box-shadow:  0 5px 10px rgba(4, 49, 94, 0.25);
+}
+
+.social-icons{
+    margin-left:20px;
+}
+.social-icons a {
+    display:inline-flex;
+    padding:8px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    font-size: 20px;
+    color: #fff;
+    text-decoration: none;
+    margin:0 8px 0 8px;
+    transition: .5s;
+    
+}
+
+.social-icons a:hover{
+     background: #fff;
+     box-shadow: 0 0 10px #fff;
+     color:#333;
+}
+
+@keyframes fadeIn{
+    from{opacity: 0; transform: scale(0.9);}
+    to{ opacity:1; transform: scale(1);}
+}
+
+
+

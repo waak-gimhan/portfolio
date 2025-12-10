@@ -1,0 +1,76 @@
+.services-sidebar{
+  position:fixed;
+  top: -462px;
+  left:-500px;
+  width:300px;
+  height:100vh;
+  background:linear-gradient(#1E90FF,#000080);
+  color:white;
+  padding:0px 20px;
+  box-shadow:4px 0 15px rgba(0,0,0,0.3);
+  transition:0.4s ease;
+  overflow-y:auto;
+  z-index:2000;
+  
+}
+.services-sidebar.active{
+  left:-80px;
+}
+
+.side-title{
+  text-align:center;
+  font-size:1.8rem;
+  margin-bottom:20px;
+  font-weight:700;
+}
+
+.service-list{
+  list-style:none;
+  padding:0;
+}
+.service-list li{
+  padding:14px 10px;
+  margin:5px 0;
+  border-radius:10px;
+  background:rgba(255,255,255,0.15);
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-size:1.1rem;
+  backdrop-filter:blur(4px);
+  transition:.3s;
+}
+
+.service-list li:hover{
+  background:rgba(255,255,255,0.25);
+  transform:translateX(5px);
+  cursor:pointer;
+}
+
+.service-list i{
+  font-size:1.4rem;
+}
+
+.close-icon {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  font-size: 2rem;
+  color: #fff;
+  cursor: pointer;
+  z-index: 2100;
+  transition: color 0.2s;
+}
+.close-icon:hover {
+  color: #ff4d4f;
+}
+
+@media(max-width:600px){
+  .services-sidebar{
+    width:230px;
+  }
+  .services-toggle{
+    font-size:1rem;
+    padding:10px 18px;
+  }
+}
